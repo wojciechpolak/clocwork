@@ -8,6 +8,17 @@ and this project follows
 
 ## [Unreleased]
 
+### Fixed
+
+- A source file that cloc is slow to read no longer goes missing from the
+  counts. cloc gives each file about a second per 1000 lines and leaves out any
+  that take longer. Before 2.08 it also printed advice after its JSON, so
+  clocwork skipped the whole project with `unreadable cloc output: Extra data`.
+  From 2.08 on it said nothing and the totals came out low. clocwork now passes
+  `--timeout=0`, so a project holding such a file takes longer to count and may
+  report more lines than before. `--timeout` still limits each project's run,
+  and a `--timeout` in `cloc_args` still reaches cloc.
+
 ## [1.0.0] - 2026-09-10
 
 The interface is settled, which is all this number says. The action's inputs,

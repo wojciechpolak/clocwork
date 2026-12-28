@@ -58,7 +58,13 @@ def build_argv(spec: ProjectSpec) -> list[str]:
     # the rest of the header anyway, and cloc 1.98 closes that shortened header
     # with a trailing comma, which no JSON parser accepts. 1.98 is what apt
     # installs on Ubuntu, so the flag bought nothing and cost every run there.
-    argv = [CLOC, "--json", "--quiet"]
+    #
+    # --timeout=0 turns off cloc's own limit, about a second per 1000 lines of
+    # one file. cloc leaves a slower file out of the counts. Before 2.08 it also
+    # prints advice after the JSON, --quiet or not, and the payload stops
+    # parsing. collect_project already limits the whole run. cloc keeps the last
+    # value it is given, so a --timeout in cloc_args still wins.
+    argv = [CLOC, "--json", "--quiet", "--timeout=0"]
     if spec.use_git:
         # Ask git for the file list, so untracked and .gitignore'd paths
         # (node_modules, dist, build output) never reach cloc.

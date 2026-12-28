@@ -55,6 +55,18 @@ class TestArgv(unittest.TestCase):
         tmp = Path(self.enterContext(tempfile.TemporaryDirectory()))
         self.assertNotIn("--hide-rate", collect.build_argv(spec(tmp)))
 
+    def test_cloc_never_drops_a_slow_file(self):
+        # Past its per-file limit cloc skips the file, and 2.06 also prints
+        # advice after the JSON, which made the whole project unreadable.
+        tmp = Path(self.enterContext(tempfile.TemporaryDirectory()))
+        self.assertIn("--timeout=0", collect.build_argv(spec(tmp)))
+
+    def test_a_configured_cloc_timeout_comes_last(self):
+        # cloc keeps the last value it is given.
+        tmp = Path(self.enterContext(tempfile.TemporaryDirectory()))
+        argv = collect.build_argv(spec(tmp, cloc_args=["--timeout=5"]))
+        self.assertLess(argv.index("--timeout=0"), argv.index("--timeout=5"))
+
     def test_plain_directory_skips_vcs(self):
         tmp = Path(self.enterContext(tempfile.TemporaryDirectory()))
         self.assertNotIn("--vcs=git", collect.build_argv(spec(tmp)))
