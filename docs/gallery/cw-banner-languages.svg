@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-label="Every project: Lines of code by language: 602 818 across 17 projects">
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-label="Lines of code by language: 1 397 752 across 18 projects">
 <style>
     .bg { fill: #ffffff; stroke: #e3e6ea; }
     .title { fill: #6b7280; }
@@ -14,182 +14,192 @@
       .muted { fill: #9aa3af; }
       .track { fill: #22262e; }
     }
-    .l0 { fill: #3178c6; }
-    .l1 { fill: #cb171e; }
-    .l2 { fill: #8a8a8a; }
-    .l3 { fill: #00add8; }
-    .l4 { fill: #f1e05a; }
-    .l5 { fill: #3572a5; }
-    .l6 { fill: #178600; }
-    .l7 { fill: #083fa1; }
-    .l8 { fill: #555555; }
-    .l9 { fill: #c6538c; }
-    .l10 { fill: #563d7c; }
-    .l11 { fill: #41b883; }
-    .l12 { fill: #3da1a2; }
-    .l13 { fill: #4f5d95; }
-    .l14 { fill: #4358b1; }
-    .l15 { fill: #e34c26; }
-    .l16 { fill: #42a0ad; }
+    .l0 { fill: #178600; }
+    .l1 { fill: #3178c6; }
+    .l2 { fill: #083fa1; }
+    .l3 { fill: #cb171e; }
+    .l4 { fill: #3572a5; }
+    .l5 { fill: #00add8; }
+    .l6 { fill: #f1e05a; }
+    .l7 { fill: #b07219; }
+    .l8 { fill: #c6538c; }
+    .l9 { fill: #555555; }
+    .l10 { fill: #3da1a2; }
+    .l11 { fill: #563d7c; }
+    .l12 { fill: #41b883; }
+    .l13 { fill: #3fa644; }
+    .l14 { fill: #e34c26; }
+    .l15 { fill: #4f5d95; }
+    .l16 { fill: #9e9e9e; }
     .l17 { fill: #89e051; }
-    .l18 { fill: #b19043; }
-    .l19 { fill: #6143b1; }
-    .l20 { fill: #3fa674; }
-    .l21 { fill: #4ba63f; }
-    .l22 { fill: #9c4221; }
-    .l23 { fill: #3da295; }
-    .l24 { fill: #8243b1; }
-    .l25 { fill: #3da298; }
-    .l26 { fill: #0060ac; }
-    .l27 { fill: #427819; }
-    .l28 { fill: #384d54; }
-    .l29 { fill: #e38c00; }
-    .l30 { fill: #6ba23d; }
-    .l31 { fill: #9e9e9e; }
-    .l32 { fill: #40a1aa; }
-    .l33 { fill: #b14387; }
-    .l34 { fill: #d1dbe0; }
-    .l35 { fill: #5443b1; }
-    .l36 { fill: #0298c3; }
-    .l37 { fill: #3fa667; }
-    .l38 { fill: #3fa655; }
-    .l39 { fill: #b17543; }
-    .l40 { fill: #3fa684; }
-    .l41 { fill: #4398b1; }
+    .l18 { fill: #4358b1; }
+    .l19 { fill: #42a0ad; }
+    .l20 { fill: #3da295; }
+    .l21 { fill: #b19043; }
+    .l22 { fill: #6143b1; }
+    .l23 { fill: #3fa674; }
+    .l24 { fill: #b14387; }
+    .l25 { fill: #4ba63f; }
+    .l26 { fill: #3da298; }
+    .l27 { fill: #e38c00; }
+    .l28 { fill: #8243b1; }
+    .l29 { fill: #9c4221; }
+    .l30 { fill: #0060ac; }
+    .l31 { fill: #384d54; }
+    .l32 { fill: #427819; }
+    .l33 { fill: #6ba23d; }
+    .l34 { fill: #b14398; }
+    .l35 { fill: #40a1aa; }
+    .l36 { fill: #b14352; }
+    .l37 { fill: #b16643; }
+    .l38 { fill: #5443b1; }
+    .l39 { fill: #d1dbe0; }
+    .l40 { fill: #3fa655; }
+    .l41 { fill: #0298c3; }
+    .l42 { fill: #8943b1; }
+    .l43 { fill: #8043b1; }
+    .l44 { fill: #f05138; }
+    .l45 { fill: #4ba63f; }
+    .l46 { fill: #3fa667; }
+    .l47 { fill: #b17543; }
+    .l48 { fill: #3fa684; }
+    .l49 { fill: #4398b1; }
     @media (prefers-color-scheme: dark) {
-      .l0 { fill: #3178c6; }
-      .l1 { fill: #cb171e; }
-      .l2 { fill: #8a8a8a; }
-      .l3 { fill: #00add8; }
-      .l4 { fill: #f1e05a; }
-      .l5 { fill: #3572a5; }
-      .l6 { fill: #178600; }
-      .l7 { fill: #0b56db; }
-      .l8 { fill: #626262; }
-      .l9 { fill: #c6538c; }
-      .l10 { fill: #7251a5; }
-      .l11 { fill: #41b883; }
-      .l12 { fill: #43b0b1; }
-      .l13 { fill: #515f98; }
-      .l14 { fill: #445ab5; }
-      .l15 { fill: #e34c26; }
-      .l16 { fill: #43a3b1; }
+      .l0 { fill: #178600; }
+      .l1 { fill: #3178c6; }
+      .l2 { fill: #0b56db; }
+      .l3 { fill: #cb171e; }
+      .l4 { fill: #3572a5; }
+      .l5 { fill: #00add8; }
+      .l6 { fill: #f1e05a; }
+      .l7 { fill: #b07219; }
+      .l8 { fill: #c6538c; }
+      .l9 { fill: #626262; }
+      .l10 { fill: #43b0b1; }
+      .l11 { fill: #7251a5; }
+      .l12 { fill: #41b883; }
+      .l13 { fill: #43b149; }
+      .l14 { fill: #e34c26; }
+      .l15 { fill: #515f98; }
+      .l16 { fill: #9e9e9e; }
       .l17 { fill: #89e051; }
-      .l18 { fill: #b19043; }
-      .l19 { fill: #6b4dbc; }
-      .l20 { fill: #43b17c; }
-      .l21 { fill: #50b143; }
-      .l22 { fill: #a04422; }
-      .l23 { fill: #43b1a3; }
-      .l24 { fill: #8243b1; }
-      .l25 { fill: #43b1a6; }
-      .l26 { fill: #0063b1; }
-      .l27 { fill: #427819; }
-      .l28 { fill: #4a6670; }
-      .l29 { fill: #e38c00; }
-      .l30 { fill: #75b143; }
-      .l31 { fill: #9e9e9e; }
-      .l32 { fill: #43a8b1; }
-      .l33 { fill: #b14387; }
-      .l34 { fill: #d1dbe0; }
-      .l35 { fill: #6151bd; }
-      .l36 { fill: #0298c3; }
-      .l37 { fill: #43b16e; }
-      .l38 { fill: #43b15b; }
-      .l39 { fill: #b17543; }
-      .l40 { fill: #43b18d; }
-      .l41 { fill: #4398b1; }
+      .l18 { fill: #445ab5; }
+      .l19 { fill: #43a3b1; }
+      .l20 { fill: #43b1a3; }
+      .l21 { fill: #b19043; }
+      .l22 { fill: #6b4dbc; }
+      .l23 { fill: #43b17c; }
+      .l24 { fill: #b14387; }
+      .l25 { fill: #50b143; }
+      .l26 { fill: #43b1a6; }
+      .l27 { fill: #e38c00; }
+      .l28 { fill: #8243b1; }
+      .l29 { fill: #a04422; }
+      .l30 { fill: #0063b1; }
+      .l31 { fill: #4a6670; }
+      .l32 { fill: #427819; }
+      .l33 { fill: #75b143; }
+      .l34 { fill: #b14398; }
+      .l35 { fill: #43a8b1; }
+      .l36 { fill: #b14352; }
+      .l37 { fill: #b16643; }
+      .l38 { fill: #6151bd; }
+      .l39 { fill: #d1dbe0; }
+      .l40 { fill: #43b15b; }
+      .l41 { fill: #0298c3; }
+      .l42 { fill: #8943b1; }
+      .l43 { fill: #8043b1; }
+      .l44 { fill: #f05138; }
+      .l45 { fill: #50b143; }
+      .l46 { fill: #43b16e; }
+      .l47 { fill: #b17543; }
+      .l48 { fill: #43b18d; }
+      .l49 { fill: #4398b1; }
     }
 </style>
 <rect class="bg" fill="#ffffff" stroke="#e3e6ea" x="0.5" y="0.5" width="1279" height="639" rx="10"/>
-<text x="72" y="206.5" class="figure" fill="#1c1e21" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="104.0" font-weight="700" text-anchor="start">Every project</text>
-<text x="72" y="249.5" class="muted" fill="#6b7280" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="27.0" font-weight="400" text-anchor="start">public and private together, the private ones masked</text>
-<text x="72" y="307.5" class="title" fill="#6b7280" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="18.0" font-weight="600" text-anchor="start">LINES OF CODE</text>
-<text x="72" y="387.5" class="figure" fill="#1c1e21" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="68.0" font-weight="700" text-anchor="start">602 818</text>
-<text x="72" y="421.5" class="muted" fill="#6b7280" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="20.0" font-weight="400" text-anchor="start">17 projects  ·  4 260 files  ·  42 languages</text>
-<path class="l0" d="M985.00 112.00A150.00 150.00 0 0 1 1128.26 306.45L1088.15 294.00A108.00 108.00 0 0 0 985.00 154.00Z" fill="#3178c6"/>
-<path class="l1" d="M1128.26 306.45A150.00 150.00 0 0 1 1025.64 406.39L1014.26 365.96A108.00 108.00 0 0 0 1088.15 294.00Z" fill="#cb171e"/>
-<path class="l2" d="M1025.64 406.39A150.00 150.00 0 0 1 898.36 384.45L922.62 350.16A108.00 108.00 0 0 0 1014.26 365.96Z" fill="#8a8a8a"/>
-<path class="l3" d="M898.36 384.45A150.00 150.00 0 0 1 845.26 316.53L884.39 301.26A108.00 108.00 0 0 0 922.62 350.16Z" fill="#00add8"/>
-<path class="l4" d="M845.26 316.53A150.00 150.00 0 0 1 835.10 267.57L877.07 266.01A108.00 108.00 0 0 0 884.39 301.26Z" fill="#f1e05a"/>
-<path class="l5" d="M835.10 267.57A150.00 150.00 0 0 1 841.38 218.73L881.59 230.84A108.00 108.00 0 0 0 877.07 266.01Z" fill="#3572a5"/>
-<path class="l6" d="M841.38 218.73A150.00 150.00 0 0 1 852.32 192.03L889.47 211.62A108.00 108.00 0 0 0 881.59 230.84Z" fill="#178600"/>
-<path class="l7" d="M852.32 192.03A150.00 150.00 0 0 1 867.55 168.70L900.43 194.83A108.00 108.00 0 0 0 889.47 211.62Z" fill="#083fa1"/>
-<path class="l8" d="M867.55 168.70A150.00 150.00 0 0 1 886.28 149.06L913.92 180.69A108.00 108.00 0 0 0 900.43 194.83Z" fill="#555555"/>
-<path class="l9" d="M886.28 149.06A150.00 150.00 0 0 1 901.10 137.66L924.59 172.47A108.00 108.00 0 0 0 913.92 180.69Z" fill="#c6538c"/>
-<path class="l10" d="M901.10 137.66A150.00 150.00 0 0 1 913.64 130.06L933.62 167.00A108.00 108.00 0 0 0 924.59 172.47Z" fill="#563d7c"/>
-<path class="l11" d="M913.64 130.06A150.00 150.00 0 0 1 924.46 124.76L941.41 163.19A108.00 108.00 0 0 0 933.62 167.00Z" fill="#41b883"/>
-<path class="l12" d="M924.46 124.76A150.00 150.00 0 0 1 933.97 120.95L948.26 160.44A108.00 108.00 0 0 0 941.41 163.19Z" fill="#3da1a2"/>
-<path class="l13" d="M933.97 120.95A150.00 150.00 0 0 1 942.07 118.27L954.09 158.52A108.00 108.00 0 0 0 948.26 160.44Z" fill="#4f5d95"/>
-<path class="l14" d="M942.07 118.27A150.00 150.00 0 0 1 947.48 116.77L957.99 157.43A108.00 108.00 0 0 0 954.09 158.52Z" fill="#4358b1"/>
-<path class="l15" d="M947.48 116.77A150.00 150.00 0 0 1 952.57 115.55L961.65 156.55A108.00 108.00 0 0 0 957.99 157.43Z" fill="#e34c26"/>
-<path class="l16" d="M952.57 115.55A150.00 150.00 0 0 1 957.36 114.57L965.10 155.85A108.00 108.00 0 0 0 961.65 156.55Z" fill="#42a0ad"/>
-<path class="l17" d="M957.36 114.57A150.00 150.00 0 0 1 961.89 113.79L968.36 155.29A108.00 108.00 0 0 0 965.10 155.85Z" fill="#89e051"/>
-<path class="l18" d="M961.89 113.79A150.00 150.00 0 0 1 964.96 113.34L970.57 154.97A108.00 108.00 0 0 0 968.36 155.29Z" fill="#b19043"/>
-<path class="l19" d="M964.96 113.34A150.00 150.00 0 0 1 967.83 112.99L972.64 154.71A108.00 108.00 0 0 0 970.57 154.97Z" fill="#6143b1"/>
-<path class="l20" d="M967.83 112.99A150.00 150.00 0 0 1 969.86 112.77L974.10 154.55A108.00 108.00 0 0 0 972.64 154.71Z" fill="#3fa674"/>
-<path class="l21" d="M969.86 112.77A150.00 150.00 0 0 1 971.44 112.61L975.23 154.44A108.00 108.00 0 0 0 974.10 154.55Z" fill="#4ba63f"/>
-<path class="l22" d="M971.44 112.61A150.00 150.00 0 0 1 972.92 112.49L976.31 154.35A108.00 108.00 0 0 0 975.23 154.44Z" fill="#9c4221"/>
-<path class="l23" d="M972.92 112.49A150.00 150.00 0 0 1 974.34 112.38L977.32 154.27A108.00 108.00 0 0 0 976.31 154.35Z" fill="#3da295"/>
-<path class="l24" d="M974.34 112.38A150.00 150.00 0 0 1 975.72 112.29L978.32 154.21A108.00 108.00 0 0 0 977.32 154.27Z" fill="#8243b1"/>
-<text x="985" y="270" class="figure" fill="#1c1e21" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="46.0" font-weight="700" text-anchor="middle">603k</text>
+<text x="72" y="214" class="title" fill="#6b7280" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="18.0" font-weight="600" text-anchor="start">LINES OF CODE</text>
+<text x="72" y="294" class="figure" fill="#1c1e21" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="68.0" font-weight="700" text-anchor="start">1 397 752</text>
+<text x="72" y="328" class="muted" fill="#6b7280" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="20.0" font-weight="400" text-anchor="start">18 projects  ·  9 181 files  ·  50 languages</text>
+<path class="l0" d="M985.00 112.00A150.00 150.00 0 0 1 1097.65 361.04L1066.11 333.31A108.00 108.00 0 0 0 985.00 154.00Z" fill="#178600"/>
+<path class="l1" d="M1097.65 361.04A150.00 150.00 0 0 1 950.61 408.01L960.24 367.12A108.00 108.00 0 0 0 1066.11 333.31Z" fill="#3178c6"/>
+<path class="l2" d="M950.61 408.01A150.00 150.00 0 0 1 854.88 336.62L891.31 315.73A108.00 108.00 0 0 0 960.24 367.12Z" fill="#083fa1"/>
+<path class="l3" d="M854.88 336.62A150.00 150.00 0 0 1 835.40 272.98L877.29 269.90A108.00 108.00 0 0 0 891.31 315.73Z" fill="#cb171e"/>
+<path class="l4" d="M835.40 272.98A150.00 150.00 0 0 1 842.68 214.63L882.53 227.89A108.00 108.00 0 0 0 877.29 269.90Z" fill="#3572a5"/>
+<path class="l5" d="M842.68 214.63A150.00 150.00 0 0 1 867.74 168.45L900.57 194.65A108.00 108.00 0 0 0 882.53 227.89Z" fill="#00add8"/>
+<path class="l6" d="M867.74 168.45A150.00 150.00 0 0 1 890.27 145.69L916.80 178.26A108.00 108.00 0 0 0 900.57 194.65Z" fill="#f1e05a"/>
+<path class="l7" d="M890.27 145.69A150.00 150.00 0 0 1 901.90 137.12L925.17 172.09A108.00 108.00 0 0 0 916.80 178.26Z" fill="#b07219"/>
+<path class="l8" d="M901.90 137.12A150.00 150.00 0 0 1 912.34 130.77L932.69 167.52A108.00 108.00 0 0 0 925.17 172.09Z" fill="#c6538c"/>
+<path class="l9" d="M912.34 130.77A150.00 150.00 0 0 1 922.81 125.50L940.22 163.72A108.00 108.00 0 0 0 932.69 167.52Z" fill="#555555"/>
+<path class="l10" d="M922.81 125.50A150.00 150.00 0 0 1 931.93 121.70L946.79 160.98A108.00 108.00 0 0 0 940.22 163.72Z" fill="#3da1a2"/>
+<path class="l11" d="M931.93 121.70A150.00 150.00 0 0 1 941.27 118.52L953.51 158.69A108.00 108.00 0 0 0 946.79 160.98Z" fill="#563d7c"/>
+<path class="l12" d="M941.27 118.52A150.00 150.00 0 0 1 948.41 116.53L958.65 157.26A108.00 108.00 0 0 0 953.51 158.69Z" fill="#41b883"/>
+<path class="l13" d="M948.41 116.53A150.00 150.00 0 0 1 954.04 115.23L962.71 156.33A108.00 108.00 0 0 0 958.65 157.26Z" fill="#3fa644"/>
+<path class="l14" d="M954.04 115.23A150.00 150.00 0 0 1 957.67 114.51L965.32 155.81A108.00 108.00 0 0 0 962.71 156.33Z" fill="#e34c26"/>
+<path class="l15" d="M957.67 114.51A150.00 150.00 0 0 1 961.29 113.89L967.93 155.36A108.00 108.00 0 0 0 965.32 155.81Z" fill="#4f5d95"/>
+<path class="l16" d="M961.29 113.89A150.00 150.00 0 0 1 964.82 113.36L970.47 154.98A108.00 108.00 0 0 0 967.93 155.36Z" fill="#9e9e9e"/>
+<path class="l17" d="M964.82 113.36A150.00 150.00 0 0 1 967.25 113.05L972.22 154.76A108.00 108.00 0 0 0 970.47 154.98Z" fill="#89e051"/>
+<path class="l18" d="M967.25 113.05A150.00 150.00 0 0 1 969.66 112.79L973.96 154.57A108.00 108.00 0 0 0 972.22 154.76Z" fill="#4358b1"/>
+<path class="l19" d="M969.66 112.79A150.00 150.00 0 0 1 971.83 112.58L975.52 154.42A108.00 108.00 0 0 0 973.96 154.57Z" fill="#42a0ad"/>
+<path class="l20" d="M971.83 112.58A150.00 150.00 0 0 1 973.57 112.44L976.77 154.31A108.00 108.00 0 0 0 975.52 154.42Z" fill="#3da295"/>
+<path class="l21" d="M973.57 112.44A150.00 150.00 0 0 1 975.12 112.33L977.88 154.23A108.00 108.00 0 0 0 976.77 154.31Z" fill="#b19043"/>
+<text x="985" y="270" class="figure" fill="#1c1e21" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="46.0" font-weight="700" text-anchor="middle">1.4M</text>
 <text x="985" y="302" class="muted" fill="#6b7280" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="20.0" font-weight="400" text-anchor="middle">lines</text>
 <rect class="track" fill="#eceff3" x="72" y="470" width="1136" height="20" rx="10.0"/>
 <clipPath id="barclip"><rect x="72" y="470" width="1136" height="20" rx="10.0"/></clipPath>
 <g id="bar" clip-path="url(#barclip)">
-<rect class="l0" x="72.00" y="470" width="338.39" height="20" fill="#3178c6"/>
-<rect class="l1" x="410.39" y="470" width="180.01" height="20" fill="#cb171e"/>
-<rect class="l2" x="590.40" y="470" width="160.93" height="20" fill="#8a8a8a"/>
-<rect class="l3" x="751.33" y="470" width="105.40" height="20" fill="#00add8"/>
-<rect class="l4" x="856.74" y="470" width="60.55" height="20" fill="#f1e05a"/>
-<rect class="l5" x="917.28" y="470" width="59.63" height="20" fill="#3572a5"/>
-<rect class="l6" x="976.91" y="470" width="34.83" height="20" fill="#178600"/>
-<rect class="l7" x="1011.74" y="470" width="33.63" height="20" fill="#083fa1"/>
-<rect class="l8" x="1045.37" y="470" width="32.76" height="20" fill="#555555"/>
-<rect class="l9" x="1078.13" y="470" width="22.56" height="20" fill="#c6538c"/>
-<rect class="l10" x="1100.68" y="470" width="17.69" height="20" fill="#563d7c"/>
-<rect class="l11" x="1118.37" y="470" width="14.52" height="20" fill="#41b883"/>
-<rect class="l12" x="1132.89" y="470" width="12.35" height="20" fill="#3da1a2"/>
-<rect class="l13" x="1145.24" y="470" width="10.29" height="20" fill="#4f5d95"/>
-<rect class="l14" x="1155.52" y="470" width="6.77" height="20" fill="#4358b1"/>
-<rect class="l15" x="1162.29" y="470" width="6.31" height="20" fill="#e34c26"/>
-<rect class="l16" x="1168.60" y="470" width="5.89" height="20" fill="#42a0ad"/>
-<rect class="l17" x="1174.49" y="470" width="5.55" height="20" fill="#89e051"/>
-<rect class="l18" x="1180.04" y="470" width="3.74" height="20" fill="#b19043"/>
-<rect class="l19" x="1183.77" y="470" width="3.49" height="20" fill="#6143b1"/>
-<rect class="l20" x="1187.26" y="470" width="2.46" height="20" fill="#3fa674"/>
-<rect class="l21" x="1189.72" y="470" width="1.91" height="20" fill="#4ba63f"/>
-<rect class="l22" x="1191.63" y="470" width="1.80" height="20" fill="#9c4221"/>
-<rect class="l23" x="1193.43" y="470" width="1.71" height="20" fill="#3da295"/>
-<rect class="l24" x="1195.14" y="470" width="1.67" height="20" fill="#8243b1"/>
-<rect class="l25" x="1196.81" y="470" width="1.54" height="20" fill="#3da298"/>
-<rect class="l26" x="1198.35" y="470" width="1.23" height="20" fill="#0060ac"/>
-<rect class="l27" x="1199.58" y="470" width="1.22" height="20" fill="#427819"/>
-<rect class="l28" x="1200.81" y="470" width="1.14" height="20" fill="#384d54"/>
-<rect class="l29" x="1201.95" y="470" width="1.11" height="20" fill="#e38c00"/>
-<rect class="l30" x="1203.05" y="470" width="1.09" height="20" fill="#6ba23d"/>
-<rect class="l31" x="1204.15" y="470" width="1.06" height="20" fill="#9e9e9e"/>
-<rect class="l32" x="1205.20" y="470" width="0.86" height="20" fill="#40a1aa"/>
-<rect class="l33" x="1206.07" y="470" width="0.58" height="20" fill="#b14387"/>
+<rect class="l0" x="72.00" y="470" width="414.39" height="20" fill="#178600"/>
+<rect class="l1" x="486.39" y="470" width="195.43" height="20" fill="#3178c6"/>
+<rect class="l2" x="681.82" y="470" width="148.04" height="20" fill="#083fa1"/>
+<rect class="l3" x="829.86" y="470" width="80.90" height="20" fill="#cb171e"/>
+<rect class="l4" x="910.76" y="470" width="71.34" height="20" fill="#3572a5"/>
+<rect class="l5" x="982.09" y="470" width="63.65" height="20" fill="#00add8"/>
+<rect class="l6" x="1045.75" y="470" width="38.68" height="20" fill="#f1e05a"/>
+<rect class="l7" x="1084.42" y="470" width="17.42" height="20" fill="#b07219"/>
+<rect class="l8" x="1101.85" y="470" width="14.73" height="20" fill="#c6538c"/>
+<rect class="l9" x="1116.57" y="470" width="14.13" height="20" fill="#555555"/>
+<rect class="l10" x="1130.70" y="470" width="11.92" height="20" fill="#3da1a2"/>
+<rect class="l11" x="1142.62" y="470" width="11.89" height="20" fill="#563d7c"/>
+<rect class="l12" x="1154.51" y="470" width="8.93" height="20" fill="#41b883"/>
+<rect class="l13" x="1163.44" y="470" width="6.97" height="20" fill="#3fa644"/>
+<rect class="l14" x="1170.42" y="470" width="4.45" height="20" fill="#e34c26"/>
+<rect class="l15" x="1174.87" y="470" width="4.44" height="20" fill="#4f5d95"/>
+<rect class="l16" x="1179.30" y="470" width="4.30" height="20" fill="#9e9e9e"/>
+<rect class="l17" x="1183.61" y="470" width="2.95" height="20" fill="#89e051"/>
+<rect class="l18" x="1186.56" y="470" width="2.92" height="20" fill="#4358b1"/>
+<rect class="l19" x="1189.48" y="470" width="2.62" height="20" fill="#42a0ad"/>
+<rect class="l20" x="1192.10" y="470" width="2.10" height="20" fill="#3da295"/>
+<rect class="l21" x="1194.20" y="470" width="1.87" height="20" fill="#b19043"/>
+<rect class="l22" x="1196.08" y="470" width="1.50" height="20" fill="#6143b1"/>
+<rect class="l23" x="1197.58" y="470" width="1.06" height="20" fill="#3fa674"/>
+<rect class="l24" x="1198.64" y="470" width="1.06" height="20" fill="#b14387"/>
+<rect class="l25" x="1199.70" y="470" width="0.82" height="20" fill="#4ba63f"/>
+<rect class="l26" x="1200.53" y="470" width="0.75" height="20" fill="#3da298"/>
+<rect class="l27" x="1201.28" y="470" width="0.72" height="20" fill="#e38c00"/>
+<rect class="l28" x="1202.00" y="470" width="0.72" height="20" fill="#8243b1"/>
+<rect class="l29" x="1202.72" y="470" width="0.67" height="20" fill="#9c4221"/>
+<rect class="l30" x="1203.40" y="470" width="0.63" height="20" fill="#0060ac"/>
+<rect class="l31" x="1204.02" y="470" width="0.55" height="20" fill="#384d54"/>
+<rect class="l32" x="1204.58" y="470" width="0.55" height="20" fill="#427819"/>
 </g>
-<circle class="l0" cx="78" cy="514" r="6" fill="#3178c6"/>
-<text x="90" y="520" class="label" fill="#1c1e21" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="20.0" font-weight="500" text-anchor="start">TypeScript</text>
-<text x="204.8" y="520" class="muted" fill="#6b7280" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="20.0" font-weight="400" text-anchor="start">29.8%</text>
-<circle class="l1" cx="296.8" cy="514" r="6" fill="#cb171e"/>
-<text x="308.8" y="520" class="label" fill="#1c1e21" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="20.0" font-weight="500" text-anchor="start">YAML</text>
-<text x="375.8" y="520" class="muted" fill="#6b7280" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="20.0" font-weight="400" text-anchor="start">15.8%</text>
-<circle class="l2" cx="463.2" cy="514" r="6" fill="#8a8a8a"/>
-<text x="475.2" y="520" class="label" fill="#1c1e21" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="20.0" font-weight="500" text-anchor="start">JSON</text>
-<text x="537.2" y="520" class="muted" fill="#6b7280" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="20.0" font-weight="400" text-anchor="start">14.2%</text>
-<circle class="l3" cx="624.6" cy="514" r="6" fill="#00add8"/>
-<text x="636.6" y="520" class="label" fill="#1c1e21" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="20.0" font-weight="500" text-anchor="start">Go</text>
-<text x="667.8" y="520" class="muted" fill="#6b7280" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="20.0" font-weight="400" text-anchor="start">9.3%</text>
-<circle class="l4" cx="748.4" cy="514" r="6" fill="#f1e05a"/>
-<text x="760.4" y="520" class="label" fill="#1c1e21" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="20.0" font-weight="500" text-anchor="start">JavaScript</text>
-<text x="875.2" y="520" class="muted" fill="#6b7280" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="20.0" font-weight="400" text-anchor="start">5.3%</text>
-<circle class="l5" cx="955.8" cy="514" r="6" fill="#3572a5"/>
-<text x="967.8" y="520" class="label" fill="#1c1e21" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="20.0" font-weight="500" text-anchor="start">Python</text>
-<text x="1039.4" y="520" class="muted" fill="#6b7280" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="20.0" font-weight="400" text-anchor="start">5.2%</text>
-<text x="1114" y="520" class="muted" fill="#6b7280" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="20.0" font-weight="400" text-anchor="start">+36 more</text>
-<text x="72" y="590" class="muted" fill="#6b7280" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="18.0" font-weight="400" text-anchor="start">clocwork · cloc · 2026-09-10</text>
+<circle class="l0" cx="78" cy="514" r="6" fill="#178600"/>
+<text x="90" y="520" class="label" fill="#1c1e21" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="20.0" font-weight="500" text-anchor="start">C#</text>
+<text x="121.2" y="520" class="muted" fill="#6b7280" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="20.0" font-weight="400" text-anchor="start">36.5%</text>
+<circle class="l1" cx="213.2" cy="514" r="6" fill="#3178c6"/>
+<text x="225.2" y="520" class="label" fill="#1c1e21" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="20.0" font-weight="500" text-anchor="start">TypeScript</text>
+<text x="340" y="520" class="muted" fill="#6b7280" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="20.0" font-weight="400" text-anchor="start">17.2%</text>
+<circle class="l2" cx="427.4" cy="514" r="6" fill="#083fa1"/>
+<text x="439.4" y="520" class="label" fill="#1c1e21" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="20.0" font-weight="500" text-anchor="start">Markdown</text>
+<text x="550.6" y="520" class="muted" fill="#6b7280" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="20.0" font-weight="400" text-anchor="start">13.0%</text>
+<circle class="l3" cx="638" cy="514" r="6" fill="#cb171e"/>
+<text x="650" y="520" class="label" fill="#1c1e21" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="20.0" font-weight="500" text-anchor="start">YAML</text>
+<text x="717" y="520" class="muted" fill="#6b7280" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="20.0" font-weight="400" text-anchor="start">7.1%</text>
+<circle class="l4" cx="793" cy="514" r="6" fill="#3572a5"/>
+<text x="805" y="520" class="label" fill="#1c1e21" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="20.0" font-weight="500" text-anchor="start">Python</text>
+<text x="876.6" y="520" class="muted" fill="#6b7280" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="20.0" font-weight="400" text-anchor="start">6.3%</text>
+<circle class="l5" cx="957.2" cy="514" r="6" fill="#00add8"/>
+<text x="969.2" y="520" class="label" fill="#1c1e21" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="20.0" font-weight="500" text-anchor="start">Go</text>
+<text x="1000.4" y="520" class="muted" fill="#6b7280" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="20.0" font-weight="400" text-anchor="start">5.6%</text>
+<text x="1075" y="520" class="muted" fill="#6b7280" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="20.0" font-weight="400" text-anchor="start">+44 more</text>
+<text x="72" y="590" class="muted" fill="#6b7280" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="18.0" font-weight="400" text-anchor="start">clocwork · cloc · 2026-12-28</text>
 </svg>

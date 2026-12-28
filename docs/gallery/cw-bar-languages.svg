@@ -1,86 +1,90 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="32" viewBox="0 0 840 32" role="img" aria-label="Language mix across 17 projects">
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="32" viewBox="0 0 840 32" role="img" aria-label="Language mix across 18 projects">
 <style>
     .neutral { fill: #737a87; }
     .neutral-track { fill: #8b929e; }
-    .l0 { fill: #3178c6; }
-    .l1 { fill: #cb171e; }
-    .l2 { fill: #8a8a8a; }
-    .l3 { fill: #00a1c9; }
-    .l4 { fill: #a4930e; }
-    .l5 { fill: #3572a5; }
-    .l6 { fill: #178600; }
-    .l7 { fill: #0b56db; }
-    .l8 { fill: #626262; }
-    .l9 { fill: #c6538c; }
-    .l10 { fill: #7251a5; }
-    .l11 { fill: #3aa576; }
-    .l12 { fill: #3da1a2; }
-    .l13 { fill: #515f98; }
-    .l14 { fill: #445ab5; }
-    .l15 { fill: #e34c26; }
-    .l16 { fill: #42a0ad; }
+    .l0 { fill: #178600; }
+    .l1 { fill: #3178c6; }
+    .l2 { fill: #0b56db; }
+    .l3 { fill: #cb171e; }
+    .l4 { fill: #3572a5; }
+    .l5 { fill: #00a1c9; }
+    .l6 { fill: #a4930e; }
+    .l7 { fill: #b07219; }
+    .l8 { fill: #c6538c; }
+    .l9 { fill: #626262; }
+    .l10 { fill: #3da1a2; }
+    .l11 { fill: #7251a5; }
+    .l12 { fill: #3aa576; }
+    .l13 { fill: #3fa644; }
+    .l14 { fill: #e34c26; }
+    .l15 { fill: #515f98; }
+    .l16 { fill: #949494; }
     .l17 { fill: #54a81e; }
-    .l18 { fill: #b19043; }
-    .l19 { fill: #6b4dbc; }
-    .l20 { fill: #3fa674; }
-    .l21 { fill: #4ba63f; }
-    .l22 { fill: #a04422; }
-    .l23 { fill: #3da295; }
-    .l24 { fill: #8243b1; }
-    .l25 { fill: #3da298; }
-    .l26 { fill: #0063b1; }
-    .l27 { fill: #427819; }
-    .l28 { fill: #4a6670; }
-    .l29 { fill: #cf7f00; }
-    .l30 { fill: #6ba23d; }
-    .l31 { fill: #949494; }
-    .l32 { fill: #40a1aa; }
-    .l33 { fill: #b14387; }
-    .l34 { fill: #7c98a7; }
-    .l35 { fill: #6151bd; }
-    .l36 { fill: #0298c3; }
-    .l37 { fill: #3fa667; }
-    .l38 { fill: #3fa655; }
-    .l39 { fill: #b17543; }
-    .l40 { fill: #3fa684; }
-    .l41 { fill: #4398b1; }
+    .l18 { fill: #445ab5; }
+    .l19 { fill: #42a0ad; }
+    .l20 { fill: #3da295; }
+    .l21 { fill: #b19043; }
+    .l22 { fill: #6b4dbc; }
+    .l23 { fill: #3fa674; }
+    .l24 { fill: #b14387; }
+    .l25 { fill: #4ba63f; }
+    .l26 { fill: #3da298; }
+    .l27 { fill: #cf7f00; }
+    .l28 { fill: #8243b1; }
+    .l29 { fill: #a04422; }
+    .l30 { fill: #0063b1; }
+    .l31 { fill: #4a6670; }
+    .l32 { fill: #427819; }
+    .l33 { fill: #6ba23d; }
+    .l34 { fill: #b14398; }
+    .l35 { fill: #40a1aa; }
+    .l36 { fill: #b14352; }
+    .l37 { fill: #b16643; }
+    .l38 { fill: #6151bd; }
+    .l39 { fill: #7c98a7; }
+    .l40 { fill: #3fa655; }
+    .l41 { fill: #0298c3; }
+    .l42 { fill: #8943b1; }
+    .l43 { fill: #8043b1; }
+    .l44 { fill: #f05138; }
+    .l45 { fill: #4ba63f; }
+    .l46 { fill: #3fa667; }
+    .l47 { fill: #b17543; }
+    .l48 { fill: #3fa684; }
+    .l49 { fill: #4398b1; }
 </style>
 <rect class="neutral-track" fill="#8b929e" x="2" y="2" width="836" height="8" rx="4.0"/>
 <clipPath id="barclip"><rect x="2" y="2" width="836" height="8" rx="4.0"/></clipPath>
 <g id="bar" clip-path="url(#barclip)">
-<rect class="l0" x="2.00" y="2" width="249.03" height="8" fill="#3178c6"/>
-<rect class="l1" x="251.03" y="2" width="132.47" height="8" fill="#cb171e"/>
-<rect class="l2" x="383.50" y="2" width="118.43" height="8" fill="#8a8a8a"/>
-<rect class="l3" x="501.93" y="2" width="77.57" height="8" fill="#00a1c9"/>
-<rect class="l4" x="579.50" y="2" width="44.56" height="8" fill="#a4930e"/>
-<rect class="l5" x="624.06" y="2" width="43.88" height="8" fill="#3572a5"/>
-<rect class="l6" x="667.94" y="2" width="25.63" height="8" fill="#178600"/>
-<rect class="l7" x="693.57" y="2" width="24.75" height="8" fill="#0b56db"/>
-<rect class="l8" x="718.32" y="2" width="24.11" height="8" fill="#626262"/>
-<rect class="l9" x="742.42" y="2" width="16.60" height="8" fill="#c6538c"/>
-<rect class="l10" x="759.02" y="2" width="13.02" height="8" fill="#7251a5"/>
-<rect class="l11" x="772.04" y="2" width="10.69" height="8" fill="#3aa576"/>
-<rect class="l12" x="782.72" y="2" width="9.09" height="8" fill="#3da1a2"/>
-<rect class="l13" x="791.81" y="2" width="7.57" height="8" fill="#515f98"/>
-<rect class="l14" x="799.38" y="2" width="4.98" height="8" fill="#445ab5"/>
-<rect class="l15" x="804.36" y="2" width="4.64" height="8" fill="#e34c26"/>
-<rect class="l16" x="809.01" y="2" width="4.33" height="8" fill="#42a0ad"/>
-<rect class="l17" x="813.34" y="2" width="4.08" height="8" fill="#54a81e"/>
-<rect class="l18" x="817.42" y="2" width="2.75" height="8" fill="#b19043"/>
-<rect class="l19" x="820.17" y="2" width="2.57" height="8" fill="#6b4dbc"/>
-<rect class="l20" x="822.74" y="2" width="1.81" height="8" fill="#3fa674"/>
-<rect class="l21" x="824.55" y="2" width="1.40" height="8" fill="#4ba63f"/>
-<rect class="l22" x="825.95" y="2" width="1.32" height="8" fill="#a04422"/>
-<rect class="l23" x="827.28" y="2" width="1.26" height="8" fill="#3da295"/>
-<rect class="l24" x="828.53" y="2" width="1.23" height="8" fill="#8243b1"/>
-<rect class="l25" x="829.77" y="2" width="1.13" height="8" fill="#3da298"/>
-<rect class="l26" x="830.90" y="2" width="0.91" height="8" fill="#0063b1"/>
-<rect class="l27" x="831.81" y="2" width="0.90" height="8" fill="#427819"/>
-<rect class="l28" x="832.71" y="2" width="0.84" height="8" fill="#4a6670"/>
-<rect class="l29" x="833.54" y="2" width="0.82" height="8" fill="#cf7f00"/>
-<rect class="l30" x="834.36" y="2" width="0.81" height="8" fill="#6ba23d"/>
-<rect class="l31" x="835.17" y="2" width="0.78" height="8" fill="#949494"/>
-<rect class="l32" x="835.94" y="2" width="0.64" height="8" fill="#40a1aa"/>
+<rect class="l0" x="2.00" y="2" width="304.95" height="8" fill="#178600"/>
+<rect class="l1" x="306.95" y="2" width="143.82" height="8" fill="#3178c6"/>
+<rect class="l2" x="450.78" y="2" width="108.94" height="8" fill="#0b56db"/>
+<rect class="l3" x="559.72" y="2" width="59.54" height="8" fill="#cb171e"/>
+<rect class="l4" x="619.26" y="2" width="52.50" height="8" fill="#3572a5"/>
+<rect class="l5" x="671.75" y="2" width="46.84" height="8" fill="#00a1c9"/>
+<rect class="l6" x="718.60" y="2" width="28.46" height="8" fill="#a4930e"/>
+<rect class="l7" x="747.06" y="2" width="12.82" height="8" fill="#b07219"/>
+<rect class="l8" x="759.88" y="2" width="10.84" height="8" fill="#c6538c"/>
+<rect class="l9" x="770.72" y="2" width="10.40" height="8" fill="#626262"/>
+<rect class="l10" x="781.11" y="2" width="8.77" height="8" fill="#3da1a2"/>
+<rect class="l11" x="789.89" y="2" width="8.75" height="8" fill="#7251a5"/>
+<rect class="l12" x="798.64" y="2" width="6.57" height="8" fill="#3aa576"/>
+<rect class="l13" x="805.21" y="2" width="5.13" height="8" fill="#3fa644"/>
+<rect class="l14" x="810.34" y="2" width="3.28" height="8" fill="#e34c26"/>
+<rect class="l15" x="813.62" y="2" width="3.27" height="8" fill="#515f98"/>
+<rect class="l16" x="816.88" y="2" width="3.17" height="8" fill="#949494"/>
+<rect class="l17" x="820.05" y="2" width="2.17" height="8" fill="#54a81e"/>
+<rect class="l18" x="822.22" y="2" width="2.15" height="8" fill="#445ab5"/>
+<rect class="l19" x="824.37" y="2" width="1.93" height="8" fill="#42a0ad"/>
+<rect class="l20" x="826.30" y="2" width="1.55" height="8" fill="#3da295"/>
+<rect class="l21" x="827.85" y="2" width="1.38" height="8" fill="#b19043"/>
+<rect class="l22" x="829.23" y="2" width="1.11" height="8" fill="#6b4dbc"/>
+<rect class="l23" x="830.33" y="2" width="0.78" height="8" fill="#3fa674"/>
+<rect class="l24" x="831.11" y="2" width="0.78" height="8" fill="#b14387"/>
+<rect class="l25" x="831.90" y="2" width="0.61" height="8" fill="#4ba63f"/>
+<rect class="l26" x="832.50" y="2" width="0.55" height="8" fill="#3da298"/>
+<rect class="l27" x="833.05" y="2" width="0.53" height="8" fill="#cf7f00"/>
+<rect class="l28" x="833.59" y="2" width="0.53" height="8" fill="#8243b1"/>
 </g>
-<text x="2" y="28" class="neutral" fill="#737a87" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11" font-weight="400" text-anchor="start">TypeScript 30%  ·  YAML 16%  ·  JSON 14%  ·  Go 9%  ·  JavaScript 5%  ·  Python 5%  ·  C# 3%  ·  Markdown 3%  ·  C 3%  ·  SCSS 2%  ·  other 9%</text>
+<text x="2" y="28" class="neutral" fill="#737a87" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11" font-weight="400" text-anchor="start">C# 36%  ·  TypeScript 17%  ·  Markdown 13%  ·  YAML 7%  ·  Python 6%  ·  Go 6%  ·  JavaScript 3%  ·  Java 2%  ·  SCSS 1%  ·  C 1%  ·  other 7%</text>
 </svg>
