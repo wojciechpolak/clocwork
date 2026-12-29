@@ -158,6 +158,10 @@ jobs:
           brew tap-new clocwork/release-test
           tap="$(brew --repository clocwork/release-test)"
           cp homebrew/Formula/clocwork.rb "$tap/Formula/clocwork.rb"
+          # Homebrew loads nothing from an unofficial tap until it is trusted.
+          # `brew install` trusts a fully qualified name by itself, `brew audit`
+          # does not.
+          brew trust --formula clocwork/release-test/clocwork
           brew style --formula clocwork/release-test/clocwork
           brew audit --strict --formula clocwork/release-test/clocwork
           brew install --formula clocwork/release-test/clocwork
