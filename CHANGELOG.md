@@ -8,6 +8,8 @@ and this project follows
 
 ## [Unreleased]
 
+## [1.0.1] - 2026-12-29
+
 ### Fixed
 
 - A source file that cloc is slow to read no longer goes missing from the
