@@ -8,6 +8,17 @@ and this project follows
 
 ## [Unreleased]
 
+## [1.0.2] - 2026-12-29
+
+The tool itself is unchanged from 1.0.1.
+
+### Fixed
+
+- A release reaches the Homebrew tap again. Homebrew now refuses to load a
+  formula from an unofficial tap until it is trusted, which stopped the 1.0.1
+  release at the audit of its own formula. The workflow now trusts that formula
+  before auditing it.
+
 ## [1.0.1] - 2026-12-29
 
 ### Fixed

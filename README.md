@@ -255,7 +255,7 @@ The action installs `cloc` and runs the tool out of its own checkout. There is
 no `pip install` step, because clocwork has no dependencies to install. Output
 lands in `out/` unless `out` says otherwise.
 
-`@v1` follows the newest 1.x release and moves when one ships. `@v1.0.1` pins
+`@v1` follows the newest 1.x release and moves when one ships. `@v1.0.2` pins
 one release, and a full commit SHA is the hardened form, which is what this
 repository's own workflows use for everything they call. `@v0` still points at
 the last 0.x release and will not move again.
@@ -350,7 +350,7 @@ Without the action, the whole thing is three lines:
 ```yaml
 - run: |
     sudo apt-get install -y cloc
-    pip install https://github.com/wojciechpolak/clocwork/releases/download/v1.0.1/clocwork-1.0.1-py3-none-any.whl
+    pip install https://github.com/wojciechpolak/clocwork/releases/download/v1.0.2/clocwork-1.0.2-py3-none-any.whl
     clocwork --repo . --out out
 ```
 
